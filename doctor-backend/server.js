@@ -28,5 +28,5 @@ app.use('/api/appointments', appointmentRoutes);
 const port = process.env.PORT || 5000;
 app.listen(port, () => console.log(`Server running on port ${port}`));
 
-import adminRoutes from "./routes/admin.js";
-app.use("/api/admin", adminRoutes);
+//import adminRoutes from "./routes/admin.js";
+//app.use("/api/admin", adminRoutes);
